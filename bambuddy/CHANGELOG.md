@@ -1,8 +1,9 @@
 <!-- https://developers.home-assistant.io/docs/add-ons/presentation#keeping-a-changelog -->
 
-## Unreleased
+## 1.3.2
 
 - Exclude the downloaded firmware cache (`data/firmware`) from Home Assistant backups.
+- Bump bambuddy to [1.3.2](https://github.com/maziggy/bambuddy/releases/tag/v1.3.2).
 
 ## 1.3.1
 
