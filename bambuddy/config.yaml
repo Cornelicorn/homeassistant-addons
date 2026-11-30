@@ -14,6 +14,9 @@ map:
   - type: ssl
   - type: addon_config
     read_only: false
+# Firmware downloads are a cache that bambuddy can fetch again
+backup_exclude:
+  - data/firmware
 ports:
   "80/tcp": 8112
 ports_description:
