@@ -1,5 +1,9 @@
 <!-- https://developers.home-assistant.io/docs/add-ons/presentation#keeping-a-changelog -->
 
+## 1.1.10
+
+- Bump version for package updates
+
 ## 1.1.9
 
 - Bump base image to 3.24
